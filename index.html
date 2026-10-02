@@ -1,196 +1,67 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
-  
-
-  
-  <title>Hexo</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-  <meta property="og:type" content="website">
-<meta property="og:title" content="Hexo">
-<meta property="og:url" content="http://example.com/index.html">
-<meta property="og:site_name" content="Hexo">
-<meta property="og:locale" content="en_US">
-<meta property="article:author" content="John Doe">
-<meta name="twitter:card" content="summary">
-  
-    <link rel="alternate" href="/atom.xml" title="Hexo" type="application/atom+xml">
-  
-  
-    <link rel="icon" href="/favicon.png">
-  
-  
-    <link href="//fonts.googleapis.com/css?family=Source+Code+Pro" rel="stylesheet" type="text/css">
-  
-  
-<link rel="stylesheet" href="/css/style.css">
-
-<meta name="generator" content="Hexo 5.4.2"></head>
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DuskRain — Web 应用、桌面工具与设备集成</title>
+<meta name="description" content="DuskRain 的个人技术主页。使用 Python、TypeScript 和 JavaScript 开发 Web 应用、桌面工具与设备配套软件。">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="DuskRain · 个人技术主页">
+<meta property="og:description" content="Web 应用 · 桌面工具 · 设备集成。技术栈、开发方向与联系方式。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://eto-ze.github.io/">
+<link rel="canonical" href="https://eto-ze.github.io/">
+<link rel="icon" href="./profile/favicon.svg" type="image/svg+xml">
+<script>try{const t=localStorage.getItem('duskrain-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
+<link rel="stylesheet" href="./profile/style.css">
+<script src="./profile/main.js" defer></script>
+</head>
 <body>
-  <div id="container">
-    <div id="wrap">
-      <header id="header">
-  <div id="banner"></div>
-  <div id="header-outer" class="outer">
-    <div id="header-title" class="inner">
-      <h1 id="logo-wrap">
-        <a href="/" id="logo">Hexo</a>
-      </h1>
-      
-    </div>
-    <div id="header-inner" class="inner">
-      <nav id="main-nav">
-        <a id="main-nav-toggle" class="nav-icon"></a>
-        
-          <a class="main-nav-link" href="/">Home</a>
-        
-          <a class="main-nav-link" href="/archives">Archives</a>
-        
-      </nav>
-      <nav id="sub-nav">
-        
-          <a id="nav-rss-link" class="nav-icon" href="/atom.xml" title="RSS Feed"></a>
-        
-        <a id="nav-search-btn" class="nav-icon" title="Search"></a>
-      </nav>
-      <div id="search-form-wrap">
-        <form action="//google.com/search" method="get" accept-charset="UTF-8" class="search-form"><input type="search" name="q" class="search-form-input" placeholder="Search"><button type="submit" class="search-form-submit">&#xF002;</button><input type="hidden" name="sitesearch" value="http://example.com"></form>
-      </div>
-    </div>
-  </div>
+<a class="skip" href="#main">跳转到正文</a>
+<header class="header">
+  <nav class="container nav" aria-label="主导航">
+    <a class="brand" href="#" aria-label="DuskRain 首页"><span class="mark" aria-hidden="true">D</span>DuskRain<span style="color:var(--blue)">.</span></a>
+    <div class="nav-links"><a href="#stack">技术栈</a><a href="#about">开发方向</a><a class="nav-contact" href="#contact">联系</a><button class="theme" data-theme-toggle aria-label="切换主题" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button></div>
+  </nav>
 </header>
-      <div class="outer">
-        <section id="main">
-  
-    <article id="post-hello-world" class="article article-type-post" itemscope itemprop="blogPost">
-  <div class="article-meta">
-    <a href="/2023/01/19/hello-world/" class="article-date">
-  <time datetime="2023-01-18T16:30:56.512Z" itemprop="datePublished">2023-01-19</time>
-</a>
-    
-  </div>
-  <div class="article-inner">
-    
-    
-      <header class="article-header">
-        
-  
-    <h1 itemprop="name">
-      <a class="article-title" href="/2023/01/19/hello-world/">Hello World</a>
-    </h1>
-  
-
-      </header>
-    
-    <div class="article-entry" itemprop="articleBody">
-      
-        <p>Welcome to <a target="_blank" rel="noopener" href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a target="_blank" rel="noopener" href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a target="_blank" rel="noopener" href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a target="_blank" rel="noopener" href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p>
-<h2 id="Quick-Start"><a href="#Quick-Start" class="headerlink" title="Quick Start"></a>Quick Start</h2><h3 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo new <span class="string">&quot;My New Post&quot;</span></span><br></pre></td></tr></table></figure>
-
-<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/writing.html">Writing</a></p>
-<h3 id="Run-server"><a href="#Run-server" class="headerlink" title="Run server"></a>Run server</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo server</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/server.html">Server</a></p>
-<h3 id="Generate-static-files"><a href="#Generate-static-files" class="headerlink" title="Generate static files"></a>Generate static files</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo generate</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/generating.html">Generating</a></p>
-<h3 id="Deploy-to-remote-sites"><a href="#Deploy-to-remote-sites" class="headerlink" title="Deploy to remote sites"></a>Deploy to remote sites</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo deploy</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>
-
-      
+<main id="main" class="container">
+  <section class="hero" aria-labelledby="name">
+    <div class="hero-copy">
+      <div class="eyebrow">INDEPENDENT DEVELOPER / ETO-ZE</div>
+      <h1 id="name">DuskRain<span style="color:var(--blue)">.</span></h1>
+      <p class="subtitle">Web 应用 · 桌面工具 · 设备集成</p>
+      <p class="intro">独立开发者，主要使用 Python、TypeScript 和 JavaScript。开发 Web 应用、桌面工具与设备配套软件，负责功能实现、服务部署和版本维护。</p>
+      <div class="actions"><a class="button primary" href="https://github.com/ETO-ze">GitHub 主页 <span aria-hidden="true">↗</span></a><a class="button" href="#stack">了解技术栈 <span aria-hidden="true">↓</span></a></div>
+      <p class="hero-note mono">CODE / INTERFACE / HARDWARE</p>
     </div>
-    <footer class="article-footer">
-      <a data-url="http://example.com/2023/01/19/hello-world/" data-id="cld313bhi0000zcvlf4npfz49" class="article-share-link">Share</a>
-      
-      
-    </footer>
-  </div>
-  
-</article>
-
-
-  
-
-
-</section>
-        
-          <aside id="sidebar">
-  
-    
-
-  
-    
-
-  
-    
-  
-    
-  <div class="widget-wrap">
-    <h3 class="widget-title">Archives</h3>
-    <div class="widget">
-      <ul class="archive-list"><li class="archive-list-item"><a class="archive-list-link" href="/archives/2023/01/">January 2023</a></li></ul>
-    </div>
-  </div>
-
-
-  
-    
-  <div class="widget-wrap">
-    <h3 class="widget-title">Recent Posts</h3>
-    <div class="widget">
-      <ul>
-        
-          <li>
-            <a href="/2023/01/19/hello-world/">Hello World</a>
-          </li>
-        
-      </ul>
-    </div>
-  </div>
-
-  
-</aside>
-        
+    <div class="architecture" role="img" aria-label="开发工作涵盖交互界面、服务逻辑和设备连接三个层面">
+      <div class="diagram-top mono"><span>DEVELOPMENT LAYERS</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></div>
+      <div class="diagram-body">
+        <div class="layer"><span class="layer-icon">&lt;/&gt;</span><div><strong>交互界面</strong><small>TypeScript · Vue · React</small></div><span class="num">01</span></div>
+        <div class="connector"></div>
+        <div class="layer"><span class="layer-icon">{ }</span><div><strong>服务逻辑</strong><small>Python · FastAPI · Node.js</small></div><span class="num">02</span></div>
+        <div class="connector"></div>
+        <div class="layer"><span class="layer-icon">⌘</span><div><strong>设备连接</strong><small>MicroPython · ESP32 · RP2040</small></div><span class="num">03</span></div>
+        <div class="diagram-foot mono"><span>BUILD. CONNECT. MAINTAIN.</span><span>D / R</span></div>
       </div>
-      <footer id="footer">
-  
-  <div class="outer">
-    <div id="footer-info" class="inner">
-      &copy; 2023 John Doe<br>
-      Powered by <a href="http://hexo.io/" target="_blank">Hexo</a>
     </div>
-  </div>
-</footer>
+  </section>
+  <div class="language-strip"><span class="label">PRIMARY LANGUAGES</span><b>Python</b><span>/</span><b>TypeScript</b><span>/</span><b>JavaScript</b></div>
+  <section id="stack" class="content" aria-labelledby="stack-title">
+    <div class="section-heading"><div><div class="section-index">01 / TECH STACK</div><h2 id="stack-title">技术栈</h2></div><p>从界面交互，到服务与设备连接。</p></div>
+    <div class="stack-grid">
+      <article class="stack-card"><div class="card-heading"><span class="card-icon" aria-hidden="true">&lt;/&gt;</span><h3>前端与交互</h3><span class="category">FRONTEND</span></div><p>构建业务界面、管理后台与浏览器 3D 场景，<br>通过 WebSocket 实现多人状态同步。</p><div class="tags"><span class="tag"><b>TS</b>TypeScript</span><span class="tag"><b>JS</b>JavaScript</span><span class="tag">Vue</span><span class="tag">React</span><span class="tag">Vite</span><span class="tag">Three.js</span></div></article>
+      <article class="stack-card"><div class="card-heading"><span class="card-icon" aria-hidden="true">{ }</span><h3>后端与自动化</h3><span class="category">BACKEND</span></div><p>实现 API、账户权限与数据存储，<br>处理数据采集、批量任务和本地工作流。</p><div class="tags"><span class="tag"><b>PY</b>Python</span><span class="tag">FastAPI</span><span class="tag">Node.js</span><span class="tag">SQLite</span></div></article>
+      <article class="stack-card"><div class="card-heading"><span class="card-icon" aria-hidden="true">⌘</span><h3>硬件与设备</h3><span class="category">HARDWARE</span></div><p>开发设备配套软件与屏幕界面，<br>完成设备通信、状态显示和软硬件联调。</p><div class="tags"><span class="tag">MicroPython</span><span class="tag">ESP32</span><span class="tag">RP2040</span><span class="tag">LVGL</span></div></article>
+      <article class="stack-card"><div class="card-heading"><span class="card-icon" aria-hidden="true">&gt;_</span><h3>工程与部署</h3><span class="category">WORKFLOW</span></div><p>管理代码版本、服务配置和部署流程，<br>通过脚本处理日常维护与重复操作。</p><div class="tags"><span class="tag">Git</span><span class="tag">Docker Compose</span><span class="tag">PowerShell</span></div></article>
     </div>
-    <nav id="mobile-nav">
-  
-    <a href="/" class="mobile-nav-link">Home</a>
-  
-    <a href="/archives" class="mobile-nav-link">Archives</a>
-  
-</nav>
-    
-
-<script src="//ajax.googleapis.com/ajax/libs/jquery/2.0.3/jquery.min.js"></script>
-
-
-  
-<link rel="stylesheet" href="/fancybox/jquery.fancybox.css">
-
-  
-<script src="/fancybox/jquery.fancybox.pack.js"></script>
-
-
-
-
-<script src="/js/script.js"></script>
-
-
-
-
-  </div>
+  </section>
+  <section id="about" class="content" aria-labelledby="about-title">
+    <div class="section-heading"><div><div class="section-index">02 / FOCUS</div><h2 id="about-title">开发方向</h2></div><p>围绕具体需求，完成可使用的软件。</p></div>
+    <div class="directions"><article class="direction"><span class="number">01</span><h3>Web 应用</h3><p>从前端界面到后端接口，连接业务流程、数据与交互体验。</p></article><article class="direction"><span class="number">02</span><h3>桌面工具</h3><p>面向本地工作场景，整合文件处理、自动化任务与操作界面。</p></article><article class="direction"><span class="number">03</span><h3>设备集成</h3><p>连接桌面软件与嵌入式设备，实现通信、控制与状态反馈。</p></article></div>
+  </section>
+  <section id="contact" class="contact" aria-labelledby="contact-title"><div><div class="section-index">03 / CONTACT</div><h2 id="contact-title">保持联系</h2><p>软件开发、设备集成与项目交流。</p></div><div class="contact-right"><div class="contact-actions"><a class="button primary" href="mailto:prdusk.com@gmail.com">prdusk.com@gmail.com <span aria-hidden="true">↗</span></a><button class="button" type="button" data-copy-email>复制邮箱</button></div><div class="copy-status" role="status" aria-live="polite" data-copy-status></div></div></section>
+  <footer><span>© 2026 DuskRain · Built with care.</span><nav aria-label="页脚导航"><a href="https://github.com/ETO-ze/ETO-ze">README ↗</a><a href="https://github.com/ETO-ze/ETO-ze.github.io">网站源码 ↗</a><a href="./legacy-index.html">旧站归档 ↗</a></nav></footer>
+</main>
 </body>
 </html>
