@@ -1,12 +1,10 @@
 # DuskRain · 个人技术主页
 
-个人介绍、技术栈与开发方向。静态 HTML / CSS / JavaScript，无构建依赖。
+用静态 HTML、CSS 和 JavaScript 展示个人介绍、技术栈与开发方向，无需构建。
 
-- 网站：https://eto-ze.github.io/
-- GitHub 个人主页：https://github.com/ETO-ze
-- 主页内容：`index.html`
-- 样式与交互：`profile/`
-- 原 Hexo 首页：`legacy-index.html`；原文章、归档与资源保留原路径。
+[访问技术主页](https://eto-ze.github.io/) · [GitHub 个人主页](https://github.com/ETO-ze)
+
+当前首页是 [index.html](index.html)，样式与交互在 [profile/](profile/)。[原 Hexo 首页](legacy-index.html)、文章、归档与资源均保留原路径。
 
 GitHub Pages 从 `main` 分支根目录发布。推送后可在仓库 Actions 与 Pages 设置中查看发布结果。
 
